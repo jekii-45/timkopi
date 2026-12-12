@@ -1,0 +1,26 @@
+{
+    "1": {
+        "id": 1,
+        "no_transaksi": "TK-20261211-001",
+        "tanggal": "2026-12-11",
+        "waktu": "10:15:00",
+        "id_user": 2,
+        "id_tipe_pesanan": 1,
+        "total_bayar": 39000,
+        "id_metode_pembayaran": 1,
+        "uang_diterima": 50000,
+        "kembali": 11000
+    },
+    "2": {
+        "id": 2,
+        "no_transaksi": "TK-20261211-002",
+        "tanggal": "2026-12-11",
+        "waktu": "10:25:00",
+        "id_user": 2,
+        "id_tipe_pesanan": 2,
+        "total_bayar": 32000,
+        "id_metode_pembayaran": 2,
+        "uang_diterima": 32000,
+        "kembali": 0
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "1": {
+        "id": 1,
+        "id_transaksi": 1,
+        "id_produk": 86,
+        "harga_satuan": 20000,
+        "qty": 1,
+        "sub_total": 20000
+    },
+    "2": {
+        "id": 2,
+        "id_transaksi": 1,
+        "id_produk": 68,
+        "harga_satuan": 19000,
+        "qty": 1,
+        "sub_total": 19000
+    },
+    "3": {
+        "id": 3,
+        "id_transaksi": 2,
+        "id_produk": 64,
+        "harga_satuan": 16000,
+        "qty": 2,
+        "sub_total": 32000
+    }
+}

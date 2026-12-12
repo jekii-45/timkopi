@@ -1,0 +1,810 @@
+{
+    "1": {
+        "id": 1,
+        "id_kategori": 1,
+        "nama_produk": "Americano",
+        "ukuran": "M",
+        "harga": 13000,
+        "status": "Aktif"
+    },
+    "2": {
+        "id": 2,
+        "id_kategori": 1,
+        "nama_produk": "Americano",
+        "ukuran": "L",
+        "harga": 18000,
+        "status": "Aktif"
+    },
+    "3": {
+        "id": 3,
+        "id_kategori": 1,
+        "nama_produk": "Ice Kopi Hitam Manis",
+        "ukuran": "M",
+        "harga": 13000,
+        "status": "Aktif"
+    },
+    "4": {
+        "id": 4,
+        "id_kategori": 1,
+        "nama_produk": "Ice Kopi Hitam Manis",
+        "ukuran": "L",
+        "harga": 18000,
+        "status": "Aktif"
+    },
+    "5": {
+        "id": 5,
+        "id_kategori": 1,
+        "nama_produk": "Cappuccino",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "6": {
+        "id": 6,
+        "id_kategori": 1,
+        "nama_produk": "Cappuccino",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "7": {
+        "id": 7,
+        "id_kategori": 1,
+        "nama_produk": "Ice Dolce Latte",
+        "ukuran": "Reguler",
+        "harga": 20000,
+        "status": "Aktif"
+    },
+    "8": {
+        "id": 8,
+        "id_kategori": 1,
+        "nama_produk": "Tim Kopi Susu",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "9": {
+        "id": 9,
+        "id_kategori": 1,
+        "nama_produk": "Tim Kopi Susu",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "10": {
+        "id": 10,
+        "id_kategori": 1,
+        "nama_produk": "Caffee Latte",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "11": {
+        "id": 11,
+        "id_kategori": 1,
+        "nama_produk": "Caffee Latte",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "12": {
+        "id": 12,
+        "id_kategori": 1,
+        "nama_produk": "Mocha Latte",
+        "ukuran": "M",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "13": {
+        "id": 13,
+        "id_kategori": 1,
+        "nama_produk": "Mocha Latte",
+        "ukuran": "L",
+        "harga": 22000,
+        "status": "Aktif"
+    },
+    "14": {
+        "id": 14,
+        "id_kategori": 1,
+        "nama_produk": "Es Kopi Coklat",
+        "ukuran": "M",
+        "harga": 15000,
+        "status": "Aktif"
+    },
+    "15": {
+        "id": 15,
+        "id_kategori": 1,
+        "nama_produk": "Es Kopi Coklat",
+        "ukuran": "L",
+        "harga": 20000,
+        "status": "Aktif"
+    },
+    "16": {
+        "id": 16,
+        "id_kategori": 1,
+        "nama_produk": "Vanilla Latte",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "17": {
+        "id": 17,
+        "id_kategori": 1,
+        "nama_produk": "Vanilla Latte",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "18": {
+        "id": 18,
+        "id_kategori": 1,
+        "nama_produk": "Caramel Latte",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "19": {
+        "id": 19,
+        "id_kategori": 1,
+        "nama_produk": "Caramel Latte",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "20": {
+        "id": 20,
+        "id_kategori": 1,
+        "nama_produk": "Ice Milopresso",
+        "ukuran": "M",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "21": {
+        "id": 21,
+        "id_kategori": 1,
+        "nama_produk": "Ice Milopresso",
+        "ukuran": "L",
+        "harga": 22000,
+        "status": "Aktif"
+    },
+    "22": {
+        "id": 22,
+        "id_kategori": 1,
+        "nama_produk": "Ice Malchapresso",
+        "ukuran": "M",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "23": {
+        "id": 23,
+        "id_kategori": 1,
+        "nama_produk": "Ice Malchapresso",
+        "ukuran": "L",
+        "harga": 22000,
+        "status": "Aktif"
+    },
+    "24": {
+        "id": 24,
+        "id_kategori": 1,
+        "nama_produk": "Ice Red Velvetpresso",
+        "ukuran": "M",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "25": {
+        "id": 25,
+        "id_kategori": 1,
+        "nama_produk": "Ice Red Velvetpresso",
+        "ukuran": "L",
+        "harga": 22000,
+        "status": "Aktif"
+    },
+    "26": {
+        "id": 26,
+        "id_kategori": 2,
+        "nama_produk": "Choco Latte",
+        "ukuran": "M",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "27": {
+        "id": 27,
+        "id_kategori": 2,
+        "nama_produk": "Choco Latte",
+        "ukuran": "L",
+        "harga": 22000,
+        "status": "Aktif"
+    },
+    "28": {
+        "id": 28,
+        "id_kategori": 2,
+        "nama_produk": "Dark Choco",
+        "ukuran": "M",
+        "harga": 15000,
+        "status": "Aktif"
+    },
+    "29": {
+        "id": 29,
+        "id_kategori": 2,
+        "nama_produk": "Dark Choco",
+        "ukuran": "L",
+        "harga": 20000,
+        "status": "Aktif"
+    },
+    "30": {
+        "id": 30,
+        "id_kategori": 2,
+        "nama_produk": "Matcha Latte",
+        "ukuran": "M",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "31": {
+        "id": 31,
+        "id_kategori": 2,
+        "nama_produk": "Matcha Latte",
+        "ukuran": "L",
+        "harga": 22000,
+        "status": "Aktif"
+    },
+    "32": {
+        "id": 32,
+        "id_kategori": 2,
+        "nama_produk": "Red Velvet",
+        "ukuran": "M",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "33": {
+        "id": 33,
+        "id_kategori": 2,
+        "nama_produk": "Red Velvet",
+        "ukuran": "L",
+        "harga": 22000,
+        "status": "Aktif"
+    },
+    "34": {
+        "id": 34,
+        "id_kategori": 2,
+        "nama_produk": "Milosaurus",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "35": {
+        "id": 35,
+        "id_kategori": 2,
+        "nama_produk": "Milosaurus",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "36": {
+        "id": 36,
+        "id_kategori": 2,
+        "nama_produk": "Black Tea",
+        "ukuran": "M",
+        "harga": 10000,
+        "status": "Aktif"
+    },
+    "37": {
+        "id": 37,
+        "id_kategori": 2,
+        "nama_produk": "Black Tea",
+        "ukuran": "L",
+        "harga": 15000,
+        "status": "Aktif"
+    },
+    "38": {
+        "id": 38,
+        "id_kategori": 2,
+        "nama_produk": "Vanilla Milk",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "39": {
+        "id": 39,
+        "id_kategori": 2,
+        "nama_produk": "Vanilla Milk",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "40": {
+        "id": 40,
+        "id_kategori": 2,
+        "nama_produk": "Caramel Milk",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "41": {
+        "id": 41,
+        "id_kategori": 2,
+        "nama_produk": "Caramel Milk",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "42": {
+        "id": 42,
+        "id_kategori": 2,
+        "nama_produk": "Lemonade Creamy",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "43": {
+        "id": 43,
+        "id_kategori": 2,
+        "nama_produk": "Lemonade Creamy",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "44": {
+        "id": 44,
+        "id_kategori": 3,
+        "nama_produk": "Mango / Lychee Tea",
+        "ukuran": "M",
+        "harga": 15000,
+        "status": "Aktif"
+    },
+    "45": {
+        "id": 45,
+        "id_kategori": 3,
+        "nama_produk": "Mango / Lychee Tea",
+        "ukuran": "L",
+        "harga": 20000,
+        "status": "Aktif"
+    },
+    "46": {
+        "id": 46,
+        "id_kategori": 3,
+        "nama_produk": "Mango / Lychee Milk",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "47": {
+        "id": 47,
+        "id_kategori": 3,
+        "nama_produk": "Mango / Lychee Milk",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "48": {
+        "id": 48,
+        "id_kategori": 3,
+        "nama_produk": "Mango / Lychee Espresso",
+        "ukuran": "M",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "49": {
+        "id": 49,
+        "id_kategori": 3,
+        "nama_produk": "Mango / Lychee Espresso",
+        "ukuran": "L",
+        "harga": 22000,
+        "status": "Aktif"
+    },
+    "50": {
+        "id": 50,
+        "id_kategori": 3,
+        "nama_produk": "Lemonade",
+        "ukuran": "M",
+        "harga": 13000,
+        "status": "Aktif"
+    },
+    "51": {
+        "id": 51,
+        "id_kategori": 3,
+        "nama_produk": "Lemonade",
+        "ukuran": "L",
+        "harga": 18000,
+        "status": "Aktif"
+    },
+    "52": {
+        "id": 52,
+        "id_kategori": 3,
+        "nama_produk": "Lemonade Tea",
+        "ukuran": "M",
+        "harga": 14000,
+        "status": "Aktif"
+    },
+    "53": {
+        "id": 53,
+        "id_kategori": 3,
+        "nama_produk": "Lemonade Tea",
+        "ukuran": "L",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "54": {
+        "id": 54,
+        "id_kategori": 3,
+        "nama_produk": "Strawberry Ice Tea",
+        "ukuran": "M",
+        "harga": 15000,
+        "status": "Aktif"
+    },
+    "55": {
+        "id": 55,
+        "id_kategori": 3,
+        "nama_produk": "Strawberry Ice Tea",
+        "ukuran": "L",
+        "harga": 20000,
+        "status": "Aktif"
+    },
+    "56": {
+        "id": 56,
+        "id_kategori": 3,
+        "nama_produk": "Black Pink (Straw Presso)",
+        "ukuran": "M",
+        "harga": 15000,
+        "status": "Aktif"
+    },
+    "57": {
+        "id": 57,
+        "id_kategori": 3,
+        "nama_produk": "Black Pink (Straw Presso)",
+        "ukuran": "L",
+        "harga": 20000,
+        "status": "Aktif"
+    },
+    "58": {
+        "id": 58,
+        "id_kategori": 3,
+        "nama_produk": "Korean Strawberry",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "59": {
+        "id": 59,
+        "id_kategori": 3,
+        "nama_produk": "Korean Strawberry",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "60": {
+        "id": 60,
+        "id_kategori": 4,
+        "nama_produk": "Coffee Vietnam (Ice)",
+        "ukuran": "Reguler",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "61": {
+        "id": 61,
+        "id_kategori": 4,
+        "nama_produk": "Vietnam Drip (Hot)",
+        "ukuran": "Reguler",
+        "harga": 14000,
+        "status": "Aktif"
+    },
+    "62": {
+        "id": 62,
+        "id_kategori": 4,
+        "nama_produk": "V60",
+        "ukuran": "Reguler",
+        "harga": 18000,
+        "status": "Aktif"
+    },
+    "63": {
+        "id": 63,
+        "id_kategori": 4,
+        "nama_produk": "Japanese Ice",
+        "ukuran": "Reguler",
+        "harga": 18000,
+        "status": "Aktif"
+    },
+    "64": {
+        "id": 64,
+        "id_kategori": 5,
+        "nama_produk": "Pandan Latte",
+        "ukuran": "Reguler",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "65": {
+        "id": 65,
+        "id_kategori": 5,
+        "nama_produk": "Klepon Latte",
+        "ukuran": "Reguler",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "66": {
+        "id": 66,
+        "id_kategori": 5,
+        "nama_produk": "Pandan Milk",
+        "ukuran": "Reguler",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "67": {
+        "id": 67,
+        "id_kategori": 5,
+        "nama_produk": "Klepon Milk",
+        "ukuran": "Reguler",
+        "harga": 17000,
+        "status": "Aktif"
+    },
+    "68": {
+        "id": 68,
+        "id_kategori": 6,
+        "nama_produk": "Katsu Saus Teriyaki",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "69": {
+        "id": 69,
+        "id_kategori": 6,
+        "nama_produk": "Katsu Saus + Mayo",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "70": {
+        "id": 70,
+        "id_kategori": 6,
+        "nama_produk": "Katsu Saus BBQ",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "71": {
+        "id": 71,
+        "id_kategori": 6,
+        "nama_produk": "Katsu Saus Lada Hitam",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "72": {
+        "id": 72,
+        "id_kategori": 6,
+        "nama_produk": "Paru Oseng Mercon",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "73": {
+        "id": 73,
+        "id_kategori": 6,
+        "nama_produk": "Sosis Baso Mercon",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "74": {
+        "id": 74,
+        "id_kategori": 6,
+        "nama_produk": "Ayam Mercon",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "75": {
+        "id": 75,
+        "id_kategori": 6,
+        "nama_produk": "Ayam Teriyaki",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "76": {
+        "id": 76,
+        "id_kategori": 6,
+        "nama_produk": "Ayam Sambel Ijo",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "77": {
+        "id": 77,
+        "id_kategori": 6,
+        "nama_produk": "Chicken Pop Saus Teriyaki",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "78": {
+        "id": 78,
+        "id_kategori": 6,
+        "nama_produk": "Chicken Pop Saus + Mayo",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "79": {
+        "id": 79,
+        "id_kategori": 6,
+        "nama_produk": "Chicken Pop Saus BBQ",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "80": {
+        "id": 80,
+        "id_kategori": 6,
+        "nama_produk": "Chicken Pop Saus Lada Hitam",
+        "ukuran": "Reguler",
+        "harga": 19000,
+        "status": "Aktif"
+    },
+    "81": {
+        "id": 81,
+        "id_kategori": 6,
+        "nama_produk": "Cumi Sambal Ijo",
+        "ukuran": "Reguler",
+        "harga": 25000,
+        "status": "Aktif"
+    },
+    "82": {
+        "id": 82,
+        "id_kategori": 6,
+        "nama_produk": "Cumi Sambal Mercon",
+        "ukuran": "Reguler",
+        "harga": 25000,
+        "status": "Aktif"
+    },
+    "83": {
+        "id": 83,
+        "id_kategori": 6,
+        "nama_produk": "Beef Teriyaki",
+        "ukuran": "Reguler",
+        "harga": 30000,
+        "status": "Aktif"
+    },
+    "84": {
+        "id": 84,
+        "id_kategori": 6,
+        "nama_produk": "Beef Mercon",
+        "ukuran": "Reguler",
+        "harga": 30000,
+        "status": "Aktif"
+    },
+    "85": {
+        "id": 85,
+        "id_kategori": 6,
+        "nama_produk": "Beef Sambal Ijo",
+        "ukuran": "Reguler",
+        "harga": 30000,
+        "status": "Aktif"
+    },
+    "86": {
+        "id": 86,
+        "id_kategori": 8,
+        "nama_produk": "Orange Mint Black",
+        "ukuran": "M",
+        "harga": 20000,
+        "status": "Aktif"
+    },
+    "87": {
+        "id": 87,
+        "id_kategori": 8,
+        "nama_produk": "Orange Mint Black",
+        "ukuran": "L",
+        "harga": 25000,
+        "status": "Aktif"
+    },
+    "88": {
+        "id": 88,
+        "id_kategori": 3,
+        "nama_produk": "Appleple Americano",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "89": {
+        "id": 89,
+        "id_kategori": 3,
+        "nama_produk": "Appleple Americano",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "90": {
+        "id": 90,
+        "id_kategori": 3,
+        "nama_produk": "Blueberry Americano",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "91": {
+        "id": 91,
+        "id_kategori": 3,
+        "nama_produk": "Blueberry Americano",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "92": {
+        "id": 92,
+        "id_kategori": 3,
+        "nama_produk": "Lemonade Americano",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "93": {
+        "id": 93,
+        "id_kategori": 3,
+        "nama_produk": "Lemonade Americano",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "94": {
+        "id": 94,
+        "id_kategori": 3,
+        "nama_produk": "Strawberry Americano",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "95": {
+        "id": 95,
+        "id_kategori": 3,
+        "nama_produk": "Strawberry Americano",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "96": {
+        "id": 96,
+        "id_kategori": 3,
+        "nama_produk": "Lychechee Americano",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "97": {
+        "id": 97,
+        "id_kategori": 3,
+        "nama_produk": "Lychechee Americano",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "98": {
+        "id": 98,
+        "id_kategori": 3,
+        "nama_produk": "Mangogogo Americano",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "99": {
+        "id": 99,
+        "id_kategori": 3,
+        "nama_produk": "Mangogogo Americano",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    },
+    "100": {
+        "id": 100,
+        "id_kategori": 3,
+        "nama_produk": "Cranberry Americano",
+        "ukuran": "M",
+        "harga": 16000,
+        "status": "Aktif"
+    },
+    "101": {
+        "id": 101,
+        "id_kategori": 3,
+        "nama_produk": "Cranberry Americano",
+        "ukuran": "L",
+        "harga": 21000,
+        "status": "Aktif"
+    }
+}

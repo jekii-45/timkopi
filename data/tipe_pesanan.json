@@ -1,0 +1,10 @@
+{
+    "1": {
+        "id": 1,
+        "nama_tipe_pesanan": "Dine In"
+    },
+    "2": {
+        "id": 2,
+        "nama_tipe_pesanan": "Take Away"
+    }
+}

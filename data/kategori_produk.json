@@ -1,0 +1,50 @@
+{
+    "1": {
+        "id": 1,
+        "nama_kategori": "Coffee Series",
+        "deskripsi": "Minuman berbasis kopi",
+        "status": "Aktif"
+    },
+    "2": {
+        "id": 2,
+        "nama_kategori": "Non-Coffee Series",
+        "deskripsi": "Minuman tanpa kopi",
+        "status": "Aktif"
+    },
+    "3": {
+        "id": 3,
+        "nama_kategori": "Fruity Series",
+        "deskripsi": "Minuman teh dan buah",
+        "status": "Aktif"
+    },
+    "4": {
+        "id": 4,
+        "nama_kategori": "Manual Brew",
+        "deskripsi": "Kopi seduh manual",
+        "status": "Aktif"
+    },
+    "5": {
+        "id": 5,
+        "nama_kategori": "Pandan Series",
+        "deskripsi": "Minuman berbasis pandan",
+        "status": "Aktif"
+    },
+    "6": {
+        "id": 6,
+        "nama_kategori": "Rice Bowl",
+        "deskripsi": "Menu nasi dan lauk",
+        "status": "Aktif"
+    },
+    "7": {
+        "id": 7,
+        "nama_kategori": "Makanan & Snack",
+        "deskripsi": "Makanan ringan dan pendamping",
+        "status": "Aktif"
+    },
+    "8": {
+        "id": 8,
+        "nama_kategori": "Menu Seasonal",
+        "deskripsi": "Menu edisi khusus atau musiman/Menu tambahan",
+        "status": "Aktif"
+    }
+}
