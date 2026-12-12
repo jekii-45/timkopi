@@ -38,8 +38,8 @@ timkopi/
 ```
 
 Setiap folder modul berisi `core.py` untuk akses data dan `view.py` untuk menu CLI.
-`modul/common.py` menyediakan operasi data bersama agar validasi dan penyimpanan
-antar tabel tetap konsisten.
+Setiap `core.py` menangani operasi data untuk tabelnya sendiri, sedangkan `view.py`
+menyediakan menu CLI modul tersebut. Tidak ada helper CRUD atau tampilan bersama.
 
 ## Data awal
 
