@@ -1,3 +1,4 @@
+# jaki
 from modul.transaksi import core
 
 
