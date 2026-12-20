@@ -1,3 +1,4 @@
+# nofian
 from modul.transaksi_detail import core
 
 
