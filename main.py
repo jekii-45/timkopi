@@ -28,7 +28,7 @@ def jalankan_program():
         print("       PROGRAM KASIR TIM KOPI")
         print("===================================")
         for pilihan, (nama, _) in MODUL.items():
-            print(f"{pilihan}. Kelola {nama}")
+            print(f"{pilihan}. {nama}")
         print("0. Keluar")
 
         pilihan = input("Masukkan pilihan Anda: ").strip()
